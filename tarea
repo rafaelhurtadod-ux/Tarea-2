@@ -6,3 +6,4 @@ timestamp=$(date +"%Y-%m-%d %H : %M : %S%z)
 count=$((RANDOM % 11))
 printf "%s %d\n" "$timestamp" "scount" > "sfname"
 sleep 0.001
+done
